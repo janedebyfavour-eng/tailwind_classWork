@@ -1,0 +1,257 @@
+:root {
+    --color-primary: #4c0082af; 
+    --color-secondary: #ff007f; 
+    --color-highlight: #00ffff; 
+    --color-text-light: #ffffff;
+    --color-text-dark: #333333;
+    --font-heading: 'Roboto', sans-serif;
+    --max-content-width: 600px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-heading);
+    color: var(--color-text-dark);
+    line-height: 1.6;
+    overflow-x: hidden; /* Prevent horizontal scroll from absolute elements */
+}
+.text{
+    font-size: 1.2em;
+    color: var(--color-text-dark);
+    margin-top: 20px;
+color: #eeeeee3b;}
+
+/* --- General Section and Content Styling --- */
+.section {
+    width: 100%;
+    padding: 40px 0;
+    position: relative;
+    overflow: hidden; /* Hide anything that goes outside a section */
+}
+
+.content-wrapper {
+    max-width: var(--max-content-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 3em;
+    font-weight: 900;
+    color: var(--color-text-light);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-top: 10px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+h3 {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.technology-news {
+    font-size: 0.9em;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: #171616;
+    margin-bottom: 5px;
+    text-transform:capitalize;
+}
+
+.sub-headline-line {
+    width: 80px;
+    height: 4px;
+    background-color: var(--color-highlight);
+    margin-bottom: 20px;
+}
+.purple-line {
+    background-color: var(--color-primary);
+}
+
+/* --- 1. Hero Header --- */
+.hero-header {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    position: relative;
+    background-image: url('robot-side-head.jpg'); /* Replace with your image file */
+    background-size: cover;
+    background-position: center bottom;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+}
+
+.menu-icon {
+    font-size: 1.5em;
+    color: var(--color-text-light);
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: var(--color-text-light);
+}
+
+.hero-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Push content to the bottom of the section */
+    padding: 40px 20px 80px 20px;
+    position: relative;
+    z-index: 2; /* Ensure text is above background image */
+}
+
+/* --- 2. Abstract Blob Introduction --- */
+.blob-intro {
+    background-color: #ffffff;
+    padding-top: 0; /* Remove top padding to stack closely with hero */
+    position: relative;
+}
+
+.abstract-blobs {
+    /* Use a large div with a gradient/image to mimic the fluid shapes */
+    position: absolute;
+    top: -50px;
+    right: 0;
+    width: 100%;
+    height: 350px;
+    /* Optional: Use a background image of the actual blob shapes */
+    background-image: url('blob-shapes.png'); /* Replace with your blob image file */
+    background-size: cover;
+    background-position: center;
+}
+
+.blob-intro .content-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.blob-intro h2 {
+    color: var(--color-primary);
+}
+
+.image-wrapper {
+    margin: 40px 0;
+    background-color: var(--color-primary); /* Section color for the background behind the image */
+    padding: 0;
+}
+
+/* --- Stylized Image Effect (Robot, Car, Shuttle) --- */
+.stylized-image {
+    width: 100%;
+    display: block;
+    /* The core styling to achieve the vibrant pink/red look */
+    filter: brightness(1.2) contrast(1.5) saturate(2) hue-rotate(-20deg);
+} */
+.bob{
+    width: 100%;
+    display: block;
+}
+
+/* --- 3. Collaboration Section --- */
+.collaboration {
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.btn-learn-more {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9em;
+    color: rgba(119, 0, 255, 0.386);
+    border: 2px solid var(--color-highlight);
+    text-transform: uppercase;
+    background-color:rgba(137, 43, 226, 0.1);
+}
+
+/* --- 4. Image Grid Section --- */
+.image-grid-section {
+    background-color: var(--color-primary);
+    padding: 0; /* Images take up full height/width of this section */
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column on mobile */
+    gap: 0;
+}
+
+.grid-item {
+    background-color: var(--color-primary); /* Background color for the image sections */
+    padding: 0;
+}
+
+/* --- 5. Feature Blocks --- */
+.features {
+    background-color: #ffffff;
+    padding-bottom: 80px;
+}
+
+.feature-block {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.icon-wrapper {
+    font-size: 2em;
+    color: var(--color-highlight);
+    margin-bottom: 10px;
+    /* In a real scenario, this would be an SVG icon */
+}
+
+.robot-icon {
+    color: var(--color-highlight);
+}
+.engineering-icon {
+    color: var(--color-highlight);
+}
+
+@media (min-width: 768px) {
+    /* Adjustments for larger screens (e.g., tablet/desktop) */
+    .hero-content {
+        max-width: 50%;
+        text-align: left;
+    }
+    .grid-container {
+        /* Two columns for the product images on larger screens */
+        grid-template-columns: 1fr 1fr;
+    }
+}
+.logo1 {
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-top: 20px;
+
+}

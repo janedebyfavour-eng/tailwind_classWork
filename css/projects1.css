@@ -1,0 +1,93 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: rgb(168, 127, 127);
+}
+
+.container{
+  display: flex;
+  width: 450px;
+  height: 300px;
+  margin: 20px auto;
+  overflow: hidden;
+  background-color: antiquewhite;
+  border-radius: 8px;
+}
+.product-image{
+  flex: 1;
+  width: 250px;
+}
+img{
+ 
+  width: 210px;
+  height: 300px;
+  object-fit: cover;
+  
+}
+
+.product-info{
+  flex: 1;
+  padding: 10px;
+  width: 200px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-size: 0.8rem;
+  margin-left: 5px;
+  margin-block: 0;
+  
+}
+.pro-top{
+  margin-bottom: 5px;
+  margin-top: 2px;
+  letter-spacing: 0.4rem;
+  font-size: smaller;
+  color: grey;
+}
+.product-info.h1{
+  margin: 10px 0px;
+
+}
+.product-info p{
+  margin-top: 15px;
+  line-height: 1.1rem;
+
+}
+.price{
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+.original-price{
+  text-decoration: line-through;
+  margin-left: 10px;
+  font-size: o.6rem;
+}
+.current-price{
+  font-weight: bolder;
+  color: rgb(199, 48, 48);
+}
+.add-to-cart{
+  width: 15px;
+  height: 15px;
+  text-align: center;
+  
+}
+button{
+  background-color: green;
+  color: white;
+  width: 200px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 5px;
+  margin-block: 10px;
+  text-align: center;
+}
+button:hover{
+  color: black;
+  background-color: rgb(25, 92, 25);
+}

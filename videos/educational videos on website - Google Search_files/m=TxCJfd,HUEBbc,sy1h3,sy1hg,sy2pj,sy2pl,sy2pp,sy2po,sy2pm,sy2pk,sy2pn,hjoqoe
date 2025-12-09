@@ -1,0 +1,24 @@
+loaded_h_0(function(_){var window=this;
+_.t("TxCJfd");
+_.qr=class{constructor(a,b,c){this.name=a;this.oa=b;this.Aa=c}getName(){return this.name}};
+_.v();
+_.t("HUEBbc");
+_.vlp=class extends _.ao{static Sa(){return{service:{window:_.bo,Ac:_.dv}}}constructor(a){super();this.window=a.service.window;this.Ac=a.service.Ac}};_.of(_.Ebb,_.vlp);
+_.v();
+_.JVc=function(a,b,c,d){_.bk(a,b).set(c,d);return a};
+_.TVc=[0,_.SVc,_.C,-1,_.lk];
+var Ibf=[0,_.lk,-1];_.Jbf=[0,_.cl,_.Hbf,_.Nk,[0,_.ok,-3,_.Nk],[0,[0,_.H],[0,_.H],_.D,_.H],[0,_.Nk,-1],_.TVc,_.H,_.Kk,_.xk,_.Kk,[0,[0,[1,2],_.Rk,[0,Ibf],_.Rk,[0,_.F,Ibf]],[0,_.Hbf]],_.Kk];
+_.Kbf=class extends _.m{constructor(a){super(a)}Twb(){return _.Si(this,4)}};
+_.Rbf=class extends _.m{constructor(a){super(a)}Uva(){return _.A(this,1)}Aa(a){return _.sg(this,1,a)}Xsc(){return _.Cg(this,_.Kbf,2,_.Dg())}Ba(a){_.Ph(this,2,_.Kbf,a)}Da(){return _.p(this,_.LQe,8)}Ca(a){_.Ib(this,_.LQe,8,a)}};
+_.Qbf=class extends _.m{constructor(a){super(a)}};_.Qbf.prototype.Aa=_.Qb([0,_.H,-4]);
+_.Lbf=class extends _.m{constructor(a){super(a)}getTitle(){return _.A(this,1)}setTitle(a){return _.sg(this,1,a)}ld(){return _.Tj(this,1)}getState(){return _.Si(this,3)}setState(a){return _.ih(this,3,a)}getId(){return _.A(this,11)}kd(a){return _.sg(this,11,a)}Cf(){return _.Oi(this,11)}};
+_.Mbf=[0,_.E,_.WVc,_.Sk,_.H,1,_.H,_.Jbf];_.Nbf=class extends _.m{constructor(a){super(a)}};_.Obf=[3,4];_.Pbf=class extends _.m{constructor(a){super(a)}Ba(){return _.A(this,1)}Ca(){return _.Tj(this,1)}getConfiguration(){return _.p(this,_.Nbf,3)}setConfiguration(a){return _.Ib(this,_.Nbf,3,a)}};_.Pbf.prototype.Aa=_.Qb([0,_.E,_.F,[0,_.E,-2,[0,_.Obf,_.H,1,_.Rk,[0,_.Sk,_.Mbf],_.Rk,[0,_.E,-1]],_.H],[0,_.D,-4],[0,_.E,-1,_.H,_.D,5,_.JQe,_.E,_.H]]);
+_.Af(_.M2a);
+_.t("hjoqoe");
+var u$C=!!(_.Wh[90]>>26&1);var v$C=class extends _.m{constructor(a){super(a)}};var w$C=class extends _.m{constructor(a){super(a)}},x$C=[1];var y$C=_.Ob([0,x$C,_.Rk,[0,_.bl]]);var z$C=class extends _.m{constructor(a){super(a)}};var A$C=class extends _.m{constructor(a){super(a)}};var B$C=class extends _.m{constructor(a){super(a)}ze(){return _.p(this,A$C,1)}XN(){return _.mi(this,A$C,1)}};var C$C=[1,2];var D$C=_.Nb(class extends _.m{constructor(a){super(a)}},[0,C$C,_.Rk,[0,_.bl],_.Rk,[0,[0,_.E,_.F,[0,_.E,_.WVc,1,_.H,2,_.Jbf],_.H]]]);var E$C=new Set(["chrome-untrusted://lens","chrome://contextual-tasks"]),F$C=[0],G$C=async function(a,b){a.Ca.has("AiModeInput")||a.Ca.set("AiModeInput",[]);a.Ca.get("AiModeInput").push(b);return async()=>{if(a.Ca.has("AiModeInput")){const c=a.Ca.get("AiModeInput"),d=c.indexOf(b);d>=0&&c.splice(d,1);c.length===0&&a.Ca.delete("AiModeInput")}}};
+_.of(_.Fbb,class extends _.ao{static Sa(){return{service:{window:_.bo,qrb:_.vlp}}}constructor(a){super();this.Ca=new Map;this.targetOrigin=null;this.window=a.service.window;this.qrb=a.service.qrb;this.window.get().addEventListener("message",b=>{if(E$C.has(b.origin))switch(this.targetOrigin=b.origin,b=D$C(b.data),_.zi(b,C$C)){case 1:b=_.$g(b,z$C,1,C$C);_.aj(b,1,_.Dg());b=this.sendMessage;var c=new w$C;var d=new v$C;d=_.zDa(d,1,F$C);c=_.Fi(c,1,x$C,d);b.call(this,c);break;case 2:if(!_.$g(b,B$C,2,C$C).XN())throw Error("kE");
+this.handleEvent("AiModeInput",_.$g(b,B$C,2,C$C).ze(),_.Rbf)}},!1)}isAvailable(){return(new URLSearchParams(_.cv(this.qrb.Ac))).get("gsc")==="2"}Ua(a){return G$C(this,a)}Ea(){return!1}Ma(){return!1}oa(){return!1}Na(){return!1}Ha(){return!1}Da(){Promise.resolve(void 0)}Ba(){return Promise.resolve(void 0)}Aa(){return Promise.resolve(void 0)}Pa(){return Promise.resolve(void 0)}handleEvent(a,b,c){if(this.Ca.has(a)){b=_.Tb(c,b.serialize());a=[...this.Ca.get(a)];for(const d of a)d(b)}}sendMessage(a){if(this.targetOrigin===
+null&&(_.Ee(Error("lE")),u$C))return;let b;const c=(b=this.targetOrigin)!=null?b:"chrome-untrusted://lens";a=y$C(a);this.window.get().parent.postMessage(a,c)}});
+_.v();
+});
+// Google Inc.

@@ -1,0 +1,21 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.head{
+  text-align: center;
+  padding-bottom: 10px;
+  
+
+
+}
+.body-1{
+  border-style: none;
+  width: none;
+  color:rgb(72, 91, 110);
+  background-color: blanchedalmond;
+  text-align: center;
+  margin-block: 900px;
+  position: center;
+}

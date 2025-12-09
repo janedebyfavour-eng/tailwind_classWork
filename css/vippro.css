@@ -1,0 +1,217 @@
+/* Basic Reset and Variables */
+:root {
+    --primary-text: #0f0f0f;
+    --secondary-text: #606060;
+    --background: #f9f9f9;
+    --header-height: 56px;
+    --sidebar-width: 240px;
+    --red-brand: #ff0000;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Roboto, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--primary-text);
+}
+
+/* 1. Header Styling (Top Bar) */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: var(--header-height);
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+    position: fixed; /* Fixed position */
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.header-left, .header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--red-brand);
+}
+
+.header-center {
+    display: flex;
+    flex-grow: 1;
+    max-width: 650px;
+    margin: 0 40px;
+}
+
+.header-center input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.header-center button {
+    padding: 8px 20px;
+    border: 1px solid #ccc;
+    background-color: #f8f8f8;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--secondary-text);
+}
+
+.user-icon {
+    width: 32px;
+    height: 32px;
+   
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+   
+}
+
+/* 2. Main Container (Sidebar + Content) */
+.main-container {
+    display: flex;
+    padding-top: var(--header-height); /* Space for the fixed header */
+}
+
+/* 3. Sidebar Styling */
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: #ffffff;
+    height: calc(100vh - var(--header-height)); /* Full height minus header */
+    position: fixed; /* Fixed position */
+    top: var(--header-height);
+    left: 0;
+    padding-top: 10px;
+    overflow-y: auto; /* Allows scrolling if content is too long */
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-list li {
+    padding: 10px 24px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nav-list li:hover {
+    background-color: #eee;
+}
+
+.nav-list li.active {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.nav-list hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 8px 0;
+}
+
+/* 4. Content Area (Video Grid) */
+.content {
+    margin-left: var(--sidebar-width); /* Push content over */
+    padding: 24px 30px;
+    flex-grow: 1;
+}
+
+.video-grid {
+    display: grid;
+    /* Create a responsive grid: 
+       auto-fill tries to fit as many columns as possible with a minimum size of 250px */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px; /* Space between videos */
+}
+
+.video-item {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.thumbnail {
+    /* Placeholder for the video thumbnail image */
+    width: 100%;
+    height: 180px; /* Aspect ratio approximation */
+    background-color: #ccc;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+.video-details {
+    display: flex;
+    gap: 12px;
+}
+
+.channel-icon {
+    width: 36px;
+    height: 36px;
+    background-color: #444; /* Placeholder for channel icon */
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.metadata h3 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+    max-height: 3.2em; /* To limit to 2 lines, similar to YouTube */
+    overflow: hidden;
+}
+
+.metadata p {
+    font-size: 14px;
+    color: var(--secondary-text);
+    margin-top: 2px;
+}
+
+/* Simple Media Query to simulate the narrow sidebar for smaller screens */
+@media (max-width: 1300px) {
+    /* In reality, YouTube switches to a "mini-sidebar" */
+    .sidebar {
+        width: 72px; 
+    }
+    .content {
+        margin-left: 72px;
+    }
+    .nav-list li span {
+        display: none; /* Hide text, just show icons */
+    }
+}

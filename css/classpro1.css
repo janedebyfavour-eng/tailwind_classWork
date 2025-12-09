@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    
+
+}
+.header{
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ccc;
+}
+.asidebox{
+    /* background-color: #f4f4f4;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px; */
+}
+.mainbox{
+    margin-top: 20px;
+}
+.footerbox{
+    /* text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-top: 2px solid #ccc; */
+  
+}
